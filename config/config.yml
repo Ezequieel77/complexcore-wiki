@@ -1,0 +1,332 @@
+# ComplexCore — spawn, homes, warps, teleports, economy, messages and staff tools.
+# After changing something: /complexcore reload (except "commands" and "economy.enabled": those need a restart).
+
+# Language of the messages: the name of a file in lang/ (en and es come with the plugin; every text can be changed
+# there). For another language, copy lang/en.yml to lang/<code>.yml (for example pt.yml), translate it and write
+# the code here. Texts missing from your file are shown in English.
+language: en
+
+spawn:
+  # Send new players to the spawn the first time they join.
+  on-first-join: true
+  # Send players to the spawn every time they join.
+  on-join: false
+  # Respawn at the spawn after dying, when the player has no bed or respawn anchor.
+  on-respawn: true
+
+homes:
+  # The home used by /sethome and /home without a name.
+  default-name: home
+  # How many homes each player can have. Everyone has "default"; the others need the permission
+  # complexcore.sethome.multiple.<group>. The highest one counts. No limit: complexcore.sethome.unlimited
+  limits:
+    default: 3
+    vip: 5
+    staff: 10
+  # Extra homes added on top of the limit above. They need the permission complexcore.sethome.extra.<group>;
+  # the highest one counts. Example: a rank with 5 homes and the "ocean" extra (5) can have 10.
+  extra: {}
+
+warps:
+  # true: each warp needs the permission complexcore.warps.<warp> (or complexcore.warps.*).
+  per-warp-permission: false
+  # If not empty, /warps (and /warp without a name) runs this command as the player instead of listing the warps.
+  # Example for a DeluxeMenus menu: "dm open warps"
+  list-command: ""
+
+economy:
+  # false: no economy at all (no /balance, /pay, /baltop, /eco and nothing registered in Vault), for servers that use
+  # another economy plugin. Needs a restart.
+  enabled: true
+  # Money of a new player.
+  starting-balance: 0
+  # Nobody can have more than this.
+  max-balance: 10000000000000
+  # How money is written: $1,234.5 (or 1,234.5$ with symbol-after: true).
+  currency-symbol: '$'
+  symbol-after: false
+  # The currency name (some plugins show it through Vault).
+  currency-name:
+    singular: dollar
+    plural: dollars
+  # The minimum amount for /pay.
+  minimum-pay: 1
+  baltop:
+    per-page: 10
+    # Players that don't show up in /baltop (for example, staff accounts).
+    exclude: []
+
+afk:
+  # Minutes without moving, chatting or using commands before a player is marked AFK (0 = never).
+  # complexcore.afk.exempt: never marked AFK automatically.
+  auto-minutes: 5
+  # true: everyone sees "X is AFK"; false: only the player.
+  broadcast: true
+
+list:
+  # Order of the groups in /list (the player's primary group, through Vault). Groups not listed go after these.
+  order: [owner, admin, mod, helper, vip]
+
+back:
+  # /back takes the player to where they were before their last teleport (permission complexcore.back).
+  # complexcore.back.ondeath: also to where they died.
+  on-teleport: true
+
+teleport:
+  # The warmup is cancelled if the player moves to another block or takes damage.
+  cancel-on-move: true
+  cancel-on-damage: true
+  # Seconds a /tpa or /tpahere request lasts.
+  tpa-expire: 60
+
+  # Warmup (seconds before teleporting) and cooldown (seconds between teleports) per rank.
+  # Everyone has "default"; the others need the permission complexcore.teleport.<group>.
+  # The lowest warmup and the lowest cooldown among the player's groups count (each one on its own).
+  # No warmup or cooldown at all: complexcore.teleport.bypass (staff).
+  groups:
+    default: {warmup: 5, cooldown: 30}
+    vip: {warmup: 3, cooldown: 15}
+    mvp: {warmup: 1, cooldown: 5}
+
+  # Optional: own values for one type (spawn, home, warp, tpa, back), with the same format.
+  # A type that is not here uses "groups". Example:
+  # types:
+  #   tpa:
+  #     default: {warmup: 5, cooldown: 60}
+  #     vip: {warmup: 2, cooldown: 20}
+  types: {}
+
+  # Effects. "default" is for every type; one part can be changed for one type (spawn, home, warp, tpa, back)
+  # by writing only that part, for example:
+  #   home:
+  #     arrival:
+  #       color: '#FFD700'
+  # Particles: https://jd.papermc.io/paper/org/bukkit/Particle.html (lowercase, like minecraft:dust).
+  # Colours: '#RRGGBB'. Sounds: https://minecraft.wiki/w/Sounds.json (like entity.enderman.teleport).
+  # To remove a part: enabled: false
+  # Players hidden from someone (vanish) never show effects.
+  effects:
+    default:
+      # A spiral around the player during the warmup; its radius grows until the warmup ends.
+      warmup:
+        particle: minecraft:dust
+        color: '#5CADE9'
+        size: 1.0
+        strands: 2
+        radius-start: 0.4
+        radius-end: 1.0
+        height: 2.0
+        per-step: 2
+        # A sound every second of the warmup (only the player hears it).
+        sound: block.note_block.hat
+        volume: 0.6
+        pitch: 1.6
+      # Where the player was, when leaving.
+      departure:
+        particle: minecraft:reverse_portal
+        amount: 30
+        spread: 0.4
+        speed: 0.05
+      # Where the player arrives (nearby players see and hear it).
+      arrival:
+        particle: minecraft:dust
+        color: '#8BCBFF'
+        size: 1.2
+        amount: 40
+        spread: 0.5
+        speed: 0.05
+        ring:
+          particle: minecraft:end_rod
+        sound: entity.enderman.teleport
+        volume: 0.8
+        pitch: 1.2
+
+# Seconds between uses of these commands, the same for everyone (0 = none). Skipped with complexcore.cooldown.bypass.
+cooldowns:
+  heal: 300
+  fix: 600
+  fix-all: 3600
+  nick: 0
+  mail: 10
+
+# Blocked items and item cooldowns. Items use Minecraft names (ENDER_PEARL, GOLDEN_APPLE, ELYTRA...).
+# Each rule: items, worlds (empty = every world), permission (empty = everyone) and seconds (cooldowns only).
+# In each list the FIRST rule that matches (item + world + permission) wins, so put the specific ones first.
+# "Using" = right click, eating/drinking, throwing, placing and wearing; a blocked elytra can't glide either.
+# complexcore.items.bypass skips everything.
+items:
+  blocked: {}
+  #  elytra-warps:
+  #    items: [ELYTRA]
+  #    worlds: [warps, minapvp, pvp]
+  cooldowns: {}
+  #  pearls-vip:
+  #    items: [ENDER_PEARL]
+  #    worlds: [warps, minapvp, pvp]
+  #    permission: complexcore.items.vip
+  #    seconds: 10
+  #  pearls-pvp:
+  #    items: [ENDER_PEARL]
+  #    worlds: [warps, minapvp, pvp]
+  #    seconds: 15
+  actionbar:
+    # always = countdown while a cooldown lasts | on-use = only when trying to use the item
+    mode: always
+
+# Nicknames (/nick). Colours need complexcore.nick.color, bold/italic... complexcore.nick.format and gradients
+# complexcore.nick.gradient. A nickname can't be another player's name or nickname.
+# Shown in chat messages, /msg, /list, deaths and joins, and as %complexcore_nick% (use it in TAB or your chat
+# plugin).
+nick:
+  min-length: 3
+  max-length: 16
+  # Characters allowed (a regular expression, checked without colours).
+  allowed-characters: '[A-Za-z0-9_]+'
+  # Added before every nickname, so players can tell it's not the real name (for example '&7~'). Empty = nothing.
+  prefix: ''
+  # Nicknames that contain any of these words are not allowed.
+  blocked-words: []
+
+# Join, quit and first-join messages. <player> = nickname (or name), <name> = real name,
+# <number> = unique player number (#1523). PlaceholderAPI placeholders work. Empty text ('') = no message.
+join-messages:
+  # false: ComplexCore doesn't touch them (vanilla's or another plugin's are used).
+  enabled: true
+  join: '<dark_gray>[<green>+</green>]</dark_gray> <gray><player>'
+  quit: '<dark_gray>[<red>-</red>]</dark_gray> <gray><player>'
+  first-join: '<gradient:#25c8fa:#ffffff><player> joined for the first time!</gradient> <gray>(#<number>)'
+  # Sound for everyone online when someone joins for the first time (empty = none).
+  first-join-sound: 'entity.player.levelup'
+  # Formats by permission: the first group the player has wins. A group without join or quit uses the general one.
+  groups: {}
+  #  staff:
+  #    permission: complexcore.join.staff
+  #    join: '<red>[Staff] <player> <gray>joined'
+  #    quit: ''
+
+# Message of the day: motd.txt is shown to players when they join (motd-first.txt instead on the first join, if it
+# exists) and with /motd. MiniMessage, <player>, <online> and PlaceholderAPI placeholders work.
+motd:
+  enabled: true
+  # Ticks after joining (20 = 1 second).
+  delay-ticks: 10
+  # With nLogin: wait until the player logs in or registers (so it doesn't get lost among the login messages).
+  wait-for-login: true
+
+# Advancement announcements in chat.
+advancements:
+  # vanilla = untouched | custom = with the formats below | hidden = none is announced
+  mode: custom
+  # <player> = nickname, <name> = real name, <advancement> = its name (hover shows the description, like vanilla),
+  # <title>, <description>. PlaceholderAPI placeholders work.
+  format: '<player> <gray>has made the advancement</gray> <advancement>'
+  # Format by type (the frame of its icon): task (normal), goal or challenge. Types not listed use "format".
+  formats:
+    challenge: '<gold>✦</gold> <player> <gray>has completed the challenge</gray> <advancement>'
+  # Which types are announced.
+  only-types: [task, goal, challenge]
+  # blacklist = every advancement except the list | whitelist = only the list.
+  # Ids like minecraft:story/mine_stone; "story/*" = every advancement that starts like that.
+  filter: blacklist
+  list: []
+  # true: only the player who made it sees the message.
+  only-self: false
+  # Worlds where nothing is announced.
+  disabled-worlds: []
+  # Extra sound for whoever sees the message (empty = none).
+  sound: ''
+
+# /mail: messages for players who are offline. They are told when they join.
+mail:
+  # Messages kept per player; when full, the oldest is deleted.
+  max-messages: 50
+  # Longest message (characters).
+  max-length: 256
+  # Messages older than this are deleted when the player joins (0 = never).
+  expire-days: 30
+
+# /broadcast: the format is in lang (extra.broadcast). Sound for everyone (empty = none).
+broadcast:
+  sound: 'block.note_block.pling'
+
+# /clear without an item: true also empties the armor and the off hand.
+clear:
+  armor: false
+
+# /near [radius]: radius without a number, and the largest one allowed.
+near:
+  default-radius: 200
+  max-radius: 1000
+
+# Every command: enabled (false = not registered, so another plugin can use the name) and its aliases.
+# The main name can't be changed. Needs a restart.
+commands:
+  spawn: {enabled: true, aliases: []}
+  setspawn: {enabled: true, aliases: []}
+  home: {enabled: true, aliases: []}
+  sethome: {enabled: true, aliases: []}
+  delhome: {enabled: true, aliases: [remhome, rmhome]}
+  homes: {enabled: true, aliases: []}
+  warp: {enabled: true, aliases: []}
+  warps: {enabled: true, aliases: []}
+  setwarp: {enabled: true, aliases: [createwarp]}
+  delwarp: {enabled: true, aliases: [remwarp, rmwarp]}
+  tpa: {enabled: true, aliases: [call, tpask]}
+  tpahere: {enabled: true, aliases: []}
+  tpaccept: {enabled: true, aliases: [tpyes]}
+  tpdeny: {enabled: true, aliases: [tpno]}
+  tpacancel: {enabled: true, aliases: []}
+  tptoggle: {enabled: true, aliases: []}
+  back: {enabled: true, aliases: []}
+  balance: {enabled: true, aliases: [bal, money]}
+  baltop: {enabled: true, aliases: [balancetop]}
+  pay: {enabled: true, aliases: []}
+  eco: {enabled: true, aliases: [economy]}
+  msg: {enabled: true, aliases: [tell, w, m, whisper, pm, t]}
+  r: {enabled: true, aliases: [reply]}
+  msgtoggle: {enabled: true, aliases: []}
+  ignore: {enabled: true, aliases: [unignore]}
+  socialspy: {enabled: true, aliases: []}
+  craft: {enabled: true, aliases: [workbench, wb]}
+  afk: {enabled: true, aliases: []}
+  list: {enabled: true, aliases: [online, who, playerlist, plist]}
+  seen: {enabled: true, aliases: []}
+  ping: {enabled: true, aliases: [latency]}
+  rules: {enabled: true, aliases: []}
+  gamemode: {enabled: true, aliases: [gm]}
+  gmc: {enabled: true, aliases: []}
+  gms: {enabled: true, aliases: []}
+  gma: {enabled: true, aliases: []}
+  gmsp: {enabled: true, aliases: []}
+  fly: {enabled: true, aliases: []}
+  tp: {enabled: true, aliases: [teleport, tpo]}
+  tphere: {enabled: true, aliases: [s, tpohere]}
+  heal: {enabled: true, aliases: []}
+  feed: {enabled: true, aliases: [eat]}
+  enderchest: {enabled: true, aliases: [ec, echest]}
+  fix: {enabled: true, aliases: [repair]}
+  speed: {enabled: true, aliases: []}
+  invsee: {enabled: true, aliases: []}
+  god: {enabled: true, aliases: [godmode]}
+  hat: {enabled: true, aliases: []}
+  trash: {enabled: true, aliases: [disposal]}
+  suicide: {enabled: true, aliases: []}
+  anvil: {enabled: true, aliases: []}
+  grindstone: {enabled: true, aliases: []}
+  smithing: {enabled: true, aliases: [smithingtable]}
+  stonecutter: {enabled: true, aliases: []}
+  loom: {enabled: true, aliases: []}
+  cartography: {enabled: true, aliases: [cartographytable]}
+  motd: {enabled: true, aliases: []}
+  nick: {enabled: true, aliases: [nickname]}
+  realname: {enabled: true, aliases: []}
+  mail: {enabled: true, aliases: []}
+  broadcast: {enabled: true, aliases: [bc, bcast]}
+  clear: {enabled: true, aliases: [ci, clearinventory]}
+  sudo: {enabled: true, aliases: []}
+  tpall: {enabled: true, aliases: []}
+  top: {enabled: true, aliases: []}
+  jump: {enabled: true, aliases: [j, jumpto]}
+  near: {enabled: true, aliases: [nearby]}
+  kill: {enabled: true, aliases: []}
+  complexcore: {aliases: [ccore]}

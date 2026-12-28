@@ -1,0 +1,8 @@
+<dark_gray><strikethrough>                                        </strikethrough>
+<#5CADE9><bold>Server rules</bold>
+<gray>1. <white>Respect every player and the staff.
+<gray>2. <white>No hacks, modified clients or exploits.
+<gray>3. <white>No spam or advertising other servers.
+<gray>4. <white>Report bugs to the staff instead of abusing them.
+<dark_gray><strikethrough>                                        </strikethrough>
+<dark_gray>(Edit plugins/ComplexCore/rules.txt)

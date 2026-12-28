@@ -1,0 +1,5 @@
+<gray><strikethrough>                                        </strikethrough>
+<#5CADE9><bold>Welcome, <player>!</bold>
+<gray>Players online: <white><online></white>
+<gray>Rules: <white><click:run_command:/rules>/rules</click></white>
+<gray><strikethrough>                                        </strikethrough>

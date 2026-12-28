@@ -1,0 +1,16 @@
+# Commands the console runs at fixed times (server time, or the one in "timezone").
+# /complexcore reload applies the changes; /complexcore schedules shows when each one runs next;
+# /complexcore schedule run <id> runs it now (to test it).
+# If the server was off at that time, that run is lost (it doesn't run when the server starts).
+#
+# timezone: America/Argentina/Buenos_Aires   # optional
+#
+# <id>:
+#   times: ["12:00", "15:00", "9 pm"]         # 24 h or am/pm
+#   from: 2026-12-15                          # optional: first day (included)
+#   until: 2027-01-06                         # optional: last day (included)
+#   skip-if-alive: krampus                    # optional: if a MythicMobs mob with that id is alive, it doesn't run
+#   warnings:                                 # optional: seconds before → text for everyone
+#     300: "<red>Krampus spawns in 5 minutes."
+#   commands:
+#     - "mm mobs spawn krampus 1 Spawn,113,116,96"
