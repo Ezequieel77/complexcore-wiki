@@ -1,0 +1,1923 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Spawn, casas, warps, teletransportes, economía, apodos, correo y herramientas de staff para Paper.">
+      
+      
+      
+        <link rel="canonical" href="https://ezequieel77.github.io/complexcore-wiki/es/reference/commands/">
+      
+      
+        <link rel="prev" href="../../features/schedules/">
+      
+      
+        <link rel="next" href="../permissions/">
+      
+      
+        
+          <link rel="alternate" href="../../../reference/commands/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="es">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Comandos - ComplexCore</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#comandos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../../" title="ComplexCore" class="md-header__button md-logo" aria-label="ComplexCore" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 21V10l7.5-5 7.5 5v11h-5v-7H5v7zM24 2v19h-7V8.93l-1-.66V6h-2v.93l-4-2.66V2zm-3 12h-2v2h2zm0-4h-2v2h2zm0-4h-2v2h2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            ComplexCore
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Comandos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="light-blue" data-md-color-accent="amber"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../reference/commands/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../getting-started/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Primeros pasos
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../essentials/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cambiar desde Essentials
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../features/teleports/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Funciones
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Referencia
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="ComplexCore" class="md-nav__button md-logo" aria-label="ComplexCore" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 21V10l7.5-5 7.5 5v11h-5v-7H5v7zM24 2v19h-7V8.93l-1-.66V6h-2v.93l-4-2.66V2zm-3 12h-2v2h2zm0-4h-2v2h2zm0-4h-2v2h2z"/></svg>
+
+    </a>
+    ComplexCore
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Primeros pasos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../essentials/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cambiar desde Essentials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funciones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Funciones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/teleports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teletransportes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/economy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Economía
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/messages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mensajes privados y AFK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/nicknames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apodos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/join-messages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mensajes de entrada y MOTD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/advancements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logros
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/mail/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Correo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/utilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utilidades para jugadores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/staff/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herramientas de staff
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/items/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objetos bloqueados y cooldowns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/fly-zones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zonas sin vuelo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../features/schedules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos programados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referencia
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Referencia
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Comandos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#teletransportes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teletransportes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#economia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Economía
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mensajes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mensajes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jugadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jugadores
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#staff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Staff
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complexcore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ComplexCore
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../permissions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Permisos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../placeholders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Placeholders de PlaceholderAPI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuración
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#teletransportes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Teletransportes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#economia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Economía
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mensajes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mensajes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#jugadores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Jugadores
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#staff" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Staff
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complexcore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ComplexCore
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="comandos">Comandos<a class="headerlink" href="#comandos" title="Permanent link">&para;</a></h1>
+<p>Alias de fábrica; se cambian en <code>config.yml</code> → <code>commands</code>. <strong>Todos</strong> = lo tienen todos por defecto;
+<strong>op</strong> = hay que darlo. El permiso de cada comando es <code>complexcore.&lt;comando&gt;</code>, salvo <code>/gmc</code>, <code>/gms</code>,
+<code>/gma</code> y <code>/gmsp</code>, que vienen con <code>complexcore.gamemode</code>.</p>
+<h2 id="teletransportes">Teletransportes<a class="headerlink" href="#teletransportes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Alias</th>
+<th>Qué hace</th>
+<th>Por defecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/spawn [jugador]</code></td>
+<td>-</td>
+<td>Ir al spawn</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/setspawn</code></td>
+<td>-</td>
+<td>Poner el spawn</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/home [casa]</code></td>
+<td>-</td>
+<td>Ir a una casa</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/sethome [casa]</code></td>
+<td>-</td>
+<td>Guardar una casa</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/delhome &lt;casa&gt;</code></td>
+<td><code>/remhome</code>, <code>/rmhome</code></td>
+<td>Borrar una casa</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/homes [jugador]</code></td>
+<td>-</td>
+<td>Listar casas</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/warp [warp] [jugador]</code></td>
+<td>-</td>
+<td>Ir a un warp</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/warps</code></td>
+<td>-</td>
+<td>Listar warps</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/setwarp &lt;warp&gt;</code></td>
+<td><code>/createwarp</code></td>
+<td>Crear un warp</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/delwarp &lt;warp&gt;</code></td>
+<td><code>/remwarp</code>, <code>/rmwarp</code></td>
+<td>Borrar un warp</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/tpa &lt;jugador&gt;</code></td>
+<td><code>/call</code>, <code>/tpask</code></td>
+<td>Pedir ir hacia un jugador</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/tpahere &lt;jugador&gt;</code></td>
+<td>-</td>
+<td>Pedirle a un jugador que venga</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/tpaccept [jugador]</code></td>
+<td><code>/tpyes</code></td>
+<td>Aceptar un pedido</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/tpdeny [jugador]</code></td>
+<td><code>/tpno</code></td>
+<td>Rechazar un pedido</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/tpacancel [jugador]</code></td>
+<td>-</td>
+<td>Cancelar tu pedido</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/tptoggle</code></td>
+<td>-</td>
+<td>Recibir pedidos o no</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/back</code></td>
+<td>-</td>
+<td>Volver al último lugar</td>
+<td>op</td>
+</tr>
+</tbody>
+</table>
+<h2 id="economia">Economía<a class="headerlink" href="#economia" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Alias</th>
+<th>Qué hace</th>
+<th>Por defecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/balance [jugador]</code></td>
+<td><code>/bal</code>, <code>/money</code></td>
+<td>Tu dinero</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/baltop [página]</code></td>
+<td><code>/balancetop</code></td>
+<td>Los más ricos</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/pay &lt;jugador&gt; &lt;cantidad&gt;</code></td>
+<td>-</td>
+<td>Dar dinero</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/eco &lt;give\|take\|set\|reset&gt; &lt;jugador\|*&gt; [cantidad]</code></td>
+<td><code>/economy</code></td>
+<td>Cambiar saldos</td>
+<td>op</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mensajes">Mensajes<a class="headerlink" href="#mensajes" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Alias</th>
+<th>Qué hace</th>
+<th>Por defecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/msg &lt;jugador&gt; &lt;mensaje&gt;</code></td>
+<td><code>/tell</code>, <code>/w</code>, <code>/m</code>, <code>/whisper</code>, <code>/pm</code>, <code>/t</code></td>
+<td>Mensaje privado</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/r &lt;mensaje&gt;</code></td>
+<td><code>/reply</code></td>
+<td>Responder</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/msgtoggle</code></td>
+<td>-</td>
+<td>Mensajes privados sí/no</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/ignore [jugador]</code></td>
+<td><code>/unignore</code></td>
+<td>Ignorar a un jugador</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/socialspy</code></td>
+<td>-</td>
+<td>Ver todos los mensajes privados</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/mail &lt;send\|read\|clear\|sendall&gt;</code></td>
+<td>-</td>
+<td>Correo</td>
+<td>Todos</td>
+</tr>
+</tbody>
+</table>
+<h2 id="jugadores">Jugadores<a class="headerlink" href="#jugadores" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Alias</th>
+<th>Qué hace</th>
+<th>Por defecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/afk</code></td>
+<td>-</td>
+<td>Marcarte AFK</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/list</code></td>
+<td><code>/online</code>, <code>/who</code>, <code>/playerlist</code>, <code>/plist</code></td>
+<td>Jugadores conectados</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/seen &lt;jugador&gt;</code></td>
+<td>-</td>
+<td>Última conexión</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/ping [jugador]</code></td>
+<td><code>/latency</code></td>
+<td>Ping</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/rules</code></td>
+<td>-</td>
+<td>Reglas del servidor</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/motd</code></td>
+<td>-</td>
+<td>Mensaje del día</td>
+<td>Todos</td>
+</tr>
+<tr>
+<td><code>/craft</code></td>
+<td><code>/workbench</code>, <code>/wb</code></td>
+<td>Mesa de crafteo</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/anvil</code></td>
+<td>-</td>
+<td>Yunque</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/grindstone</code></td>
+<td>-</td>
+<td>Afilador</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/smithing</code></td>
+<td><code>/smithingtable</code></td>
+<td>Mesa de herrería</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/stonecutter</code></td>
+<td>-</td>
+<td>Cortapiedras</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/loom</code></td>
+<td>-</td>
+<td>Telar</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/cartography</code></td>
+<td><code>/cartographytable</code></td>
+<td>Mesa de cartografía</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/enderchest [jugador]</code></td>
+<td><code>/ec</code>, <code>/echest</code></td>
+<td>Cofre de ender</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/fix [all]</code></td>
+<td><code>/repair</code></td>
+<td>Reparar objetos</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/hat</code></td>
+<td>-</td>
+<td>Ponerte el objeto de la mano</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/trash</code></td>
+<td><code>/disposal</code></td>
+<td>Basurero</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/suicide</code></td>
+<td>-</td>
+<td>Matarte</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/nick [jugador] &lt;apodo\|off&gt;</code></td>
+<td><code>/nickname</code></td>
+<td>Apodo</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/realname &lt;apodo&gt;</code></td>
+<td>-</td>
+<td>Quién usa un apodo</td>
+<td>op</td>
+</tr>
+</tbody>
+</table>
+<h2 id="staff">Staff<a class="headerlink" href="#staff" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Alias</th>
+<th>Qué hace</th>
+<th>Por defecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/gamemode &lt;modo&gt; [jugador]</code></td>
+<td><code>/gm</code></td>
+<td>Modo de juego</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/gmc [jugador]</code></td>
+<td>-</td>
+<td>Creativo</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/gms [jugador]</code></td>
+<td>-</td>
+<td>Supervivencia</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/gma [jugador]</code></td>
+<td>-</td>
+<td>Aventura</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/gmsp [jugador]</code></td>
+<td>-</td>
+<td>Espectador</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/fly [jugador] [enable\|disable]</code></td>
+<td>-</td>
+<td>Vuelo</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/tp &lt;jugador&gt; [jugador] \| &lt;x&gt; &lt;y&gt; &lt;z&gt; [jugador]</code></td>
+<td><code>/teleport</code>, <code>/tpo</code></td>
+<td>Teletransportar</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/tphere &lt;jugador&gt;</code></td>
+<td><code>/s</code>, <code>/tpohere</code></td>
+<td>Traer a un jugador</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/tpall [jugador]</code></td>
+<td>-</td>
+<td>Traer a todos</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/top</code></td>
+<td>-</td>
+<td>Bloque más alto</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/jump</code></td>
+<td><code>/j</code>, <code>/jumpto</code></td>
+<td>Bloque que miras</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/near [radio]</code></td>
+<td><code>/nearby</code></td>
+<td>Jugadores cerca</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/heal [jugador]</code></td>
+<td>-</td>
+<td>Curar</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/feed [jugador]</code></td>
+<td><code>/eat</code></td>
+<td>Llenar el hambre</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/god [jugador]</code></td>
+<td><code>/godmode</code></td>
+<td>Sin daño</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/speed &lt;0-10&gt; [walk\|fly] [jugador]</code></td>
+<td>-</td>
+<td>Velocidad</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/invsee &lt;jugador&gt;</code></td>
+<td>-</td>
+<td>Ver un inventario</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/clear [jugador] [objeto] [cantidad]</code></td>
+<td><code>/ci</code>, <code>/clearinventory</code></td>
+<td>Vaciar un inventario</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/kill &lt;jugador&gt;</code></td>
+<td>-</td>
+<td>Matar a un jugador</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/sudo &lt;jugador&gt; &lt;comando\|c:mensaje&gt;</code></td>
+<td>-</td>
+<td>Hacer que un jugador ejecute algo</td>
+<td>op</td>
+</tr>
+<tr>
+<td><code>/broadcast &lt;mensaje&gt;</code></td>
+<td><code>/bc</code>, <code>/bcast</code></td>
+<td>Anuncio</td>
+<td>op</td>
+</tr>
+</tbody>
+</table>
+<h2 id="complexcore">ComplexCore<a class="headerlink" href="#complexcore" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/complexcore reload</code></td>
+<td>Recarga config, textos y schedules</td>
+</tr>
+<tr>
+<td><code>/complexcore import essentials [balances]</code></td>
+<td>Ver <a href="../../essentials/">Cambiar desde Essentials</a></td>
+</tr>
+<tr>
+<td><code>/complexcore schedules</code></td>
+<td>Lista los comandos programados</td>
+</tr>
+<tr>
+<td><code>/complexcore schedule run &lt;id&gt;</code></td>
+<td>Ejecuta uno ahora</td>
+</tr>
+</tbody>
+</table>
+<p>Todos necesitan <code>complexcore.admin</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../../features/schedules/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Comandos programados">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                Comandos programados
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../permissions/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Permisos">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                Permisos
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.footer", "search.highlight", "search.suggest", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
